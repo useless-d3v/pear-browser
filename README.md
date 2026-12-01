@@ -11,7 +11,7 @@ also this is just an upload of my whole qtcreator project so i dont think you ca
 *maybe i lack the knowledge to compile it on windows*
 
 # What comes in pear folder?
-it has the source code and build folder alongside CMakeLists.txt *the build folder being a linux x86 64 bit ELF*
+it has the source code alongside CMakeLists.txt
 
 # About the Browser
 the browser itself is a qt widget wrapper for QWebEngine and it lacks a lot of features a normal browser would
