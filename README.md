@@ -6,6 +6,8 @@
 # Disclaimer!
 this is my first ever upload on github even though i had this account for much longer
 
+and if you see a leftover build folder, delete it, i dont know why i cant delete it on the repo :(
+
 also this is just an upload of my whole qtcreator project so i dont think you can just git clone it outside linux 
 
 *maybe i lack the knowledge to compile it on windows*
