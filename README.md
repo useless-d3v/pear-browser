@@ -2,18 +2,12 @@
 
 <img width="1348" height="908" alt="image" src="https://github.com/user-attachments/assets/0b68b28c-07f6-43ba-b4aa-7d39d40c690d" />
 
+# I need help
+i test and commit on my linux machine, maming i dont know if there are any issues on windows
 
-# Disclaimer!
-this is my first ever upload on github even though i had this account for much longer
+i really need help for testing the browser for windows
 
-and if you see a leftover build folder, delete it, i dont know why i cant delete it on the repo :(
-
-also this is just an upload of my whole qtcreator project so i dont think you can just git clone it outside linux 
-
-*maybe i lack the knowledge to compile it on windows*
-
-# What comes in pear folder?
-it has the source code alongside CMakeLists.txt
+*because i lack the knowledge how to cross compile*
 
 # About the Browser
 the browser itself is a qt widget wrapper for QWebEngine and it lacks a lot of features a normal browser would
