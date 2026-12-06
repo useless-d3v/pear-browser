@@ -28,4 +28,3 @@ the browser itself is a qt widget wrapper for QWebEngine and it lacks a lot of f
 and a slider to zoom in and out alongside a mute button
 
 <img width="1348" height="58" alt="image" src="https://github.com/user-attachments/assets/f0d8ffd3-5126-485e-a5db-41bb726733fa" />
-
