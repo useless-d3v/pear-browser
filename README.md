@@ -3,7 +3,7 @@
 <img width="1348" height="908" alt="image" src="https://github.com/user-attachments/assets/0b68b28c-07f6-43ba-b4aa-7d39d40c690d" />
 
 # I need help
-i test and commit on my linux machine, maming i dont know if there are any issues on windows
+i test and commit on my linux machine, so i dont know if there are any issues on windows
 
 i really need help for testing the browser for windows
 
