@@ -2,8 +2,10 @@
 #define WEBCANVAS_H
 
 #include <QWidget>
+#include <QRegularExpression>
 #include "webview.h"
 #include "searchbar.h"
+
 
 QT_BEGIN_NAMESPACE
 namespace Ui { class WebCanvas; }

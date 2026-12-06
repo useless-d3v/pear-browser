@@ -17,9 +17,30 @@ WebCanvas::WebCanvas(QWebEngineProfile *user, QWidget *parent)
         emit this->web->newTab();
     });
 
-    QObject::connect(this->bar, &SearchBar::urlSearch , this, [this](QUrl search)
-                     {
-        this->web->load(search);
+    QObject::connect(this->bar, &SearchBar::rawSearch , this, [this](QString search)
+    {
+        QRegularExpression expr = QRegularExpression("((http(s)?:\\/\\/.)?( www\\.)?[-a-zA-Z0-9@:%._\\+~#=]{2,256}\\.[a-z]{2,6}([-a-zA-Z0-9@:%_\\+.~#?&\\/=]*))");
+
+        QRegularExpressionMatch match = expr.match(search);
+
+        if (match.hasMatch()) {
+            QString hasurl = match.captured(0);
+            QString hasprotocol = match.captured(2);
+            QString haspath = match.captured(5);
+            this->web->load(search);
+
+            return;
+        } 
+        else 
+        {
+            // TODO: different browing engines to choose from
+            QString newsearch("https://duckduckgo.com/");
+            newsearch = newsearch + search;  
+            this->web->load(newsearch);
+
+            return;
+        }
+
     });
 
     QObject::connect(this->web, &WebView::urlChanged, this, [this](QUrl url)
